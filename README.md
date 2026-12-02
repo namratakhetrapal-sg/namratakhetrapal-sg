@@ -19,8 +19,7 @@ My work and writing sit at the intersection of **technology leadership, jurispru
 *### Featured Recognition & Media
 - **Salesforce Official Feature:** [Celebrating Trailblazers at Salesforce](https://www.linkedin.com/posts/namratakhetrapal_celebrating-trailblazers-at-salesforce-activity-6793766472083755008-Iosl) — Official recognition as a Global Salesforce Trailblazer & Golden Hoodie recipient.
 - **Salesforce Women's Network:** [Salesforce Women's Network Shares How to Break Gender Bias](https://www.salesforce.com/ap/blog/salesforce-womens-network-gender-bias/) — Featured commentary on workplace equity, LeanIn Circles in ASEAN, and breaking bias in tech.
-* ---
-
+---
 ### Connect & Read My Work
 * **Essays & Legal Commentary:** [Substack](https://namratakhetrapal.substack.com)
 * **Official Hub & Credentials:** [Official Portfolio](https://sites.google.com/view/namratakhetrapal/)
