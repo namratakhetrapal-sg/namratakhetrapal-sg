@@ -16,6 +16,12 @@ My work and writing sit at the intersection of **technology leadership, jurispru
 * **Legal Commentary & Governance:** Writing on Singapore’s legal frameworks, mergers & acquisitions (M&A), corporate governance, and digital identity.
 * **Data Protection & AI:** Certified in Singapore’s Personal Data Protection Act (PDPA), cybersecurity, and AI fundamentals.
 * **Education & Community:** MBA in International Business & Marketing (Batch Rank #1); B.Sc. (Hons.) in Zoology from Miranda House, University of Delhi; Founder of *Circle of Support*.
+* <h2>Featured Recognition &amp; Press</h2>
+<ul>
+  <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">Celebrating Trailblazers at Salesforce (Official Recognition)</a></li>
+  <li><a href="https://www.salesforce.com/ap/blog/salesforce-womens-network-gender-bias/" target="_blank" rel="noopener noreferrer">Salesforce Women's Network Shares How to Break Gender Bias — Salesforce</a></li>
+</ul>
+
 
 ---
 
