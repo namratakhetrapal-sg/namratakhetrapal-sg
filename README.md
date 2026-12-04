@@ -24,7 +24,7 @@ My work and writing sit at the intersection of **technology leadership, jurispru
 * **Essays & Legal Commentary:** [Substack](https://namratakhetrapal.substack.com)
 * **Official Hub & Credentials:** [Official Portfolio](https://sites.google.com/view/namratakhetrapal/)
 * **Professional Network:** [LinkedIn](https://linkedin.com/in/namratakhetrapal/)
-* **Executive Profile:** [Crunchbase](https://crunchbase.com/person/namrata-khetrapal-9084)
+* **Executive Profile:** [Crunchbase](https://crunchbase.com/person/namrata-khetrapal-sg)
 * **Updates & Commentary:** [X (Twitter)](https://x.com/namrata_sg)
 ---
 © 2026 Namrata Khetrapal. All rights reserved. All original essays, commentary, and frameworks published here are protected by copyright and may not be reproduced without written consent.
