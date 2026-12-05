@@ -21,6 +21,7 @@ My work and writing sit at the intersection of **technology leadership, jurispru
 - **Salesforce Women's Network:** [Salesforce Women's Network Shares How to Break Gender Bias](https://www.salesforce.com/ap/blog/salesforce-womens-network-gender-bias/) — Featured commentary on workplace equity, LeanIn Circles in ASEAN, and breaking bias in tech.
 ---
 ### Connect & Read My Work
+* [Speakin Profile](https://www.speakin.co/profile/namrata-khetrapal.html)
 * **Essays & Legal Commentary:** [Substack](https://namratakhetrapal.substack.com)
 * **Official Hub & Credentials:** [Official Portfolio](https://sites.google.com/view/namratakhetrapal/)
 * **Professional Network:** [LinkedIn](https://linkedin.com/in/namratakhetrapal/)
