@@ -31,7 +31,7 @@ My work and writing sit at the intersection of **technology leadership, jurispru
 * **Executive Profile:** [Crunchbase](https://crunchbase.com/person/namrata-khetrapal-sg)
 * **Updates & Commentary:** [X (Twitter)](https://x.com/namrata_sg)
 * **Executive Biography & Links:** [about.me](https://about.me/namratakhetrapal)
-* **Crunchbase Verified Listing:** [Namrata Khetrapal](https://www.crunchbase.com/person/namrata-khetrapal-sg)
-* **Instagram Official:**[@namratakhetrapal.official](https://www.instagram.com/namratakhetrapal.official)
+* **Crunchbase Verified Listing:** [Namrata Khetrapal (https://www.crunchbase.com/person/namrata-khetrapal-sg)
+* **Instagram Official:**[@namratakhetrapal.official(https://www.instagram.com/namratakhetrapal.official)
 ---
 © 2026 Namrata Khetrapal. All rights reserved. All original essays, commentary, and frameworks published here are protected by copyright and may not be reproduced without written consent.
