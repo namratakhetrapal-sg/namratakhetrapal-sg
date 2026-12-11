@@ -16,17 +16,21 @@ My work and writing sit at the intersection of **technology leadership, jurispru
 * **Legal Commentary & Governance:** Writing on Singapore’s legal frameworks, mergers & acquisitions (M&A), corporate governance, and digital identity.
 * **Data Protection & AI:** Certified in Singapore’s Personal Data Protection Act (PDPA), cybersecurity, and AI fundamentals.
 * **Education & Community:** MBA in International Business & Marketing (Batch Rank #1); B.Sc. (Hons.) in Zoology from Miranda House, University of Delhi; Founder of *Circle of Support*.
-*### Featured Recognition & Media
-- **Salesforce Official Feature:** [Celebrating Trailblazers at Salesforce](https://www.linkedin.com/posts/namratakhetrapal_celebrating-trailblazers-at-salesforce-activity-6793766472083755008-Iosl) — Official recognition as a Global Salesforce Trailblazer & Golden Hoodie recipient.
-- **Salesforce Women's Network:** [Salesforce Women's Network Shares How to Break Gender Bias](https://www.salesforce.com/ap/blog/salesforce-womens-network-gender-bias/) — Featured commentary on workplace equity, LeanIn Circles in ASEAN, and breaking bias in tech.
+
+### Featured Recognition & Media
+* **Salesforce Official Feature:** [Celebrating Trailblazers at Salesforce](https://www.linkedin.com/posts/namratakhetrapal_celebrating-trailblazers-at-salesforce-activity-6793766472083755008-Iosl) — Official recognition as a Global Salesforce Trailblazer & Golden Hoodie recipient.
+* **Salesforce Women's Network:** [Salesforce Women's Network Shares How to Break Gender Bias](https://www.salesforce.com/ap/blog/salesforce-womens-network-gender-bias/) — Featured commentary on workplace equity, LeanIn Circles in ASEAN, and breaking bias in tech.
+
 ---
 
+### Initiatives & Background
 * **Circle of Support:** [Community Advocacy Initiative](https://sites.google.com/view/namratakhetrapal/circle-of-support)
 * **Credentials & Background:** [Full Credentials & Detailed Background](https://sites.google.com/view/namratakhetrapal/credentials-background)
+
 ---
 
 ### Connect & Read My Work
-* **Speaker Profile: [Speakin](https://www.speakin.co/profile/namrata-khetrapal.html)
+* **Speaker Profile:** [Speakin](https://www.speakin.co/profile/namrata-khetrapal.html)
 * **Essays & Legal Commentary:** [Substack](https://namratakhetrapal.substack.com)
 * **Official Hub & Credentials:** [Official Portfolio](https://sites.google.com/view/namratakhetrapal/)
 * **Professional Network:** [LinkedIn](https://linkedin.com/in/namratakhetrapal/)
