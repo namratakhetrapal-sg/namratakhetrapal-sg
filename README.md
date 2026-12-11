@@ -16,6 +16,8 @@ My work and writing sit at the intersection of **technology leadership, jurispru
 * **Legal Commentary & Governance:** Writing on Singapore’s legal frameworks, mergers & acquisitions (M&A), corporate governance, and digital identity.
 * **Data Protection & AI:** Certified in Singapore’s Personal Data Protection Act (PDPA), cybersecurity, and AI fundamentals.
 * **Education & Community:** MBA in International Business & Marketing (Batch Rank #1); B.Sc. (Hons.) in Zoology from Miranda House, University of Delhi; Founder of *Circle of Support*.
+  
+---
 
 ### Featured Recognition & Media
 * **Salesforce Official Feature:** [Celebrating Trailblazers at Salesforce](https://www.linkedin.com/posts/namratakhetrapal_celebrating-trailblazers-at-salesforce-activity-6793766472083755008-Iosl) — Official recognition as a Global Salesforce Trailblazer & Golden Hoodie recipient.
